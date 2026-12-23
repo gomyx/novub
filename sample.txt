@@ -1,0 +1,4 @@
+https://example.com/docs
+https://deploy:s3cret@git.example.com/org/repo.git
+ftp://backup@files.example.com/nightly/
+ssh://git@github.com/org/repo.git
